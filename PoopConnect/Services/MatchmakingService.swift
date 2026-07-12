@@ -2,7 +2,7 @@ import FirebaseFirestore
 
 final class MatchmakingService {
     private let db = Firestore.firestore()
-    private var sessionListener: ListenerRegistration?
+    private var sessionListeners: [ListenerRegistration] = []
 
     func joinQueue(uid: String, completion: @escaping (Result<Void, Error>) -> Void) {
         db.collection("waitingPool").document(uid).setData([
@@ -69,30 +69,39 @@ final class MatchmakingService {
         }
     }
 
+    /// Two separate queries, each equality-scoped to `uid`, rather than one query over
+    /// every active session — Firestore rejects list queries it can't statically prove
+    /// satisfy the security rules, and a query with no `uid` filter can't be proven safe.
     func listenForSession(uid: String, onMatched: @escaping (Session) -> Void) {
-        sessionListener = db.collection("sessions")
+        func handle(_ snapshot: QuerySnapshot?) {
+            guard let doc = snapshot?.documents.first else { return }
+            let data = doc.data()
+            guard let userA = data["userA"] as? String,
+                  let userB = data["userB"] as? String else { return }
+            onMatched(Session(
+                id: doc.documentID,
+                userA: userA,
+                userB: userB,
+                status: .active,
+                createdAt: (data["createdAt"] as? Timestamp)?.dateValue() ?? Date()
+            ))
+        }
+
+        let listenerA = db.collection("sessions")
+            .whereField("userA", isEqualTo: uid)
             .whereField("status", isEqualTo: "active")
-            .addSnapshotListener { snapshot, _ in
-                guard let docs = snapshot?.documents else { return }
-                for doc in docs {
-                    let data = doc.data()
-                    guard let userA = data["userA"] as? String,
-                          let userB = data["userB"] as? String,
-                          userA == uid || userB == uid else { continue }
-                    let session = Session(
-                        id: doc.documentID,
-                        userA: userA,
-                        userB: userB,
-                        status: .active,
-                        createdAt: (data["createdAt"] as? Timestamp)?.dateValue() ?? Date()
-                    )
-                    onMatched(session)
-                }
-            }
+            .addSnapshotListener { snapshot, _ in handle(snapshot) }
+
+        let listenerB = db.collection("sessions")
+            .whereField("userB", isEqualTo: uid)
+            .whereField("status", isEqualTo: "active")
+            .addSnapshotListener { snapshot, _ in handle(snapshot) }
+
+        sessionListeners = [listenerA, listenerB]
     }
 
     func stopListening() {
-        sessionListener?.remove()
-        sessionListener = nil
+        sessionListeners.forEach { $0.remove() }
+        sessionListeners = []
     }
 }

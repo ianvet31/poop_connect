@@ -20,6 +20,7 @@
 		9441CCBC10F1366867DDD923 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A93B50B852C3F8ABDF795FBD /* HomeView.swift */; };
 		990760D670A41ED3690BC017 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF53B021C008CEBBB45441F1 /* Theme.swift */; };
 		B593C6F9940B1909825BFFD3 /* FirebaseAuth in Frameworks */ = {isa = PBXBuildFile; productRef = 30D8C95D29E01661E6C76942 /* FirebaseAuth */; };
+		D08678A79FA5191E62462543 /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = 807729C0E339C6A095F8C321 /* GoogleService-Info.plist */; };
 		E0025156F287AFE9496020DA /* DrawingCanvasView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 81020D126749D3C53BA45E4D /* DrawingCanvasView.swift */; };
 		F40A80A2F40724B3D947508B /* MatchmakingService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 19B20E605022DD6414469C1D /* MatchmakingService.swift */; };
 		F7500F1C45D5106AC0568CE6 /* Message.swift in Sources */ = {isa = PBXBuildFile; fileRef = E27BC192D8D61E89291E7268 /* Message.swift */; };
@@ -32,6 +33,7 @@
 		3651DF28C97FA464E391CB31 /* WaitingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WaitingView.swift; sourceTree = "<group>"; };
 		43D03F3E4315684733C51560 /* Session.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Session.swift; sourceTree = "<group>"; };
 		47130E0B05C8578AF7B2D6F6 /* FirebaseService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FirebaseService.swift; sourceTree = "<group>"; };
+		807729C0E339C6A095F8C321 /* GoogleService-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = "GoogleService-Info.plist"; sourceTree = "<group>"; };
 		81020D126749D3C53BA45E4D /* DrawingCanvasView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DrawingCanvasView.swift; sourceTree = "<group>"; };
 		90AAB2CCB79ED6E857105DE2 /* ChatView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatView.swift; sourceTree = "<group>"; };
 		A93B50B852C3F8ABDF795FBD /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
@@ -138,6 +140,7 @@
 		D62989C2486282E2A94F1ABB /* PoopConnect */ = {
 			isa = PBXGroup;
 			children = (
+				807729C0E339C6A095F8C321 /* GoogleService-Info.plist */,
 				416F753253F6BB18CE34385A /* App */,
 				0EAF388AD9E95F87EBE006E7 /* Models */,
 				22D7D504A7CD490C095B4BB7 /* Services */,
@@ -156,6 +159,7 @@
 			buildConfigurationList = 32AE3B28562BB5EF275C91EB /* Build configuration list for PBXNativeTarget "PoopConnect" */;
 			buildPhases = (
 				C82FAE96CC66843AFE1E204E /* Sources */,
+				E5E09073687D3B081071B6FD /* Resources */,
 				1A8E3AF59CFE5E6D2C80512B /* Frameworks */,
 			);
 			buildRules = (
@@ -204,6 +208,17 @@
 			);
 		};
 /* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		E5E09073687D3B081071B6FD /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D08678A79FA5191E62462543 /* GoogleService-Info.plist in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
 		C82FAE96CC66843AFE1E204E /* Sources */ = {
