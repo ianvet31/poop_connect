@@ -1,0 +1,442 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0762244780A864E1188228A7 /* MatchmakingViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 159D45B98014A2DDAB2B978F /* MatchmakingViewModel.swift */; };
+		0EDF6FBA90EAAE71477CA11A /* Session.swift in Sources */ = {isa = PBXBuildFile; fileRef = 43D03F3E4315684733C51560 /* Session.swift */; };
+		3E6A63B09ACE0CEE59D68ADC /* WaitingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3651DF28C97FA464E391CB31 /* WaitingView.swift */; };
+		4331193BEB82E4E17FAFAC9F /* FirebaseService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 47130E0B05C8578AF7B2D6F6 /* FirebaseService.swift */; };
+		52BD2A27586A616B190A657F /* MessageBubble.swift in Sources */ = {isa = PBXBuildFile; fileRef = FCAC8F933D2EE66A722A8A94 /* MessageBubble.swift */; };
+		67A99FC4F4025140258F7B24 /* PoopConnectApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = FBFB2581BCCE2609AB6C870F /* PoopConnectApp.swift */; };
+		74C62B99CE78167B500F3CBC /* ChatViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 248CDD9B0753FD630171EF63 /* ChatViewModel.swift */; };
+		810B0E3C9A840366F21E1F2C /* FirebaseFirestore in Frameworks */ = {isa = PBXBuildFile; productRef = 93931BAA238060502FF2FCDA /* FirebaseFirestore */; };
+		858655B2D1492403E4251127 /* ChatView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 90AAB2CCB79ED6E857105DE2 /* ChatView.swift */; };
+		8E83067EE6093CBA13B52D93 /* FirebaseStorage in Frameworks */ = {isa = PBXBuildFile; productRef = 857E0CEF1F2A1D0E46168AB8 /* FirebaseStorage */; };
+		9441CCBC10F1366867DDD923 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A93B50B852C3F8ABDF795FBD /* HomeView.swift */; };
+		990760D670A41ED3690BC017 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF53B021C008CEBBB45441F1 /* Theme.swift */; };
+		B593C6F9940B1909825BFFD3 /* FirebaseAuth in Frameworks */ = {isa = PBXBuildFile; productRef = 30D8C95D29E01661E6C76942 /* FirebaseAuth */; };
+		E0025156F287AFE9496020DA /* DrawingCanvasView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 81020D126749D3C53BA45E4D /* DrawingCanvasView.swift */; };
+		F40A80A2F40724B3D947508B /* MatchmakingService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 19B20E605022DD6414469C1D /* MatchmakingService.swift */; };
+		F7500F1C45D5106AC0568CE6 /* Message.swift in Sources */ = {isa = PBXBuildFile; fileRef = E27BC192D8D61E89291E7268 /* Message.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		159D45B98014A2DDAB2B978F /* MatchmakingViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MatchmakingViewModel.swift; sourceTree = "<group>"; };
+		19B20E605022DD6414469C1D /* MatchmakingService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MatchmakingService.swift; sourceTree = "<group>"; };
+		248CDD9B0753FD630171EF63 /* ChatViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatViewModel.swift; sourceTree = "<group>"; };
+		3651DF28C97FA464E391CB31 /* WaitingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WaitingView.swift; sourceTree = "<group>"; };
+		43D03F3E4315684733C51560 /* Session.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Session.swift; sourceTree = "<group>"; };
+		47130E0B05C8578AF7B2D6F6 /* FirebaseService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FirebaseService.swift; sourceTree = "<group>"; };
+		81020D126749D3C53BA45E4D /* DrawingCanvasView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DrawingCanvasView.swift; sourceTree = "<group>"; };
+		90AAB2CCB79ED6E857105DE2 /* ChatView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatView.swift; sourceTree = "<group>"; };
+		A93B50B852C3F8ABDF795FBD /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		D458D472EF12501744D7FD95 /* PoopConnect.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = PoopConnect.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		E27BC192D8D61E89291E7268 /* Message.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Message.swift; sourceTree = "<group>"; };
+		FBFB2581BCCE2609AB6C870F /* PoopConnectApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PoopConnectApp.swift; sourceTree = "<group>"; };
+		FCAC8F933D2EE66A722A8A94 /* MessageBubble.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MessageBubble.swift; sourceTree = "<group>"; };
+		FF53B021C008CEBBB45441F1 /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		1A8E3AF59CFE5E6D2C80512B /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B593C6F9940B1909825BFFD3 /* FirebaseAuth in Frameworks */,
+				810B0E3C9A840366F21E1F2C /* FirebaseFirestore in Frameworks */,
+				8E83067EE6093CBA13B52D93 /* FirebaseStorage in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		0EAF388AD9E95F87EBE006E7 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				E27BC192D8D61E89291E7268 /* Message.swift */,
+				43D03F3E4315684733C51560 /* Session.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		1FA91B36DD40379C2B7C9877 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				FCAC8F933D2EE66A722A8A94 /* MessageBubble.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		22D7D504A7CD490C095B4BB7 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				47130E0B05C8578AF7B2D6F6 /* FirebaseService.swift */,
+				19B20E605022DD6414469C1D /* MatchmakingService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		416F753253F6BB18CE34385A /* App */ = {
+			isa = PBXGroup;
+			children = (
+				FBFB2581BCCE2609AB6C870F /* PoopConnectApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		5F2502DD340D9A7A3C51F383 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				D458D472EF12501744D7FD95 /* PoopConnect.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		67681A58A5F917E8196ED335 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				90AAB2CCB79ED6E857105DE2 /* ChatView.swift */,
+				81020D126749D3C53BA45E4D /* DrawingCanvasView.swift */,
+				A93B50B852C3F8ABDF795FBD /* HomeView.swift */,
+				3651DF28C97FA464E391CB31 /* WaitingView.swift */,
+				1FA91B36DD40379C2B7C9877 /* Components */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		6C37A16A125DB2B509537F2A /* Theme */ = {
+			isa = PBXGroup;
+			children = (
+				FF53B021C008CEBBB45441F1 /* Theme.swift */,
+			);
+			path = Theme;
+			sourceTree = "<group>";
+		};
+		B09B9C9A3965ABEED1F1FCD2 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				248CDD9B0753FD630171EF63 /* ChatViewModel.swift */,
+				159D45B98014A2DDAB2B978F /* MatchmakingViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		C883B6A01294A6E24A1FB6F1 = {
+			isa = PBXGroup;
+			children = (
+				D62989C2486282E2A94F1ABB /* PoopConnect */,
+				5F2502DD340D9A7A3C51F383 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		D62989C2486282E2A94F1ABB /* PoopConnect */ = {
+			isa = PBXGroup;
+			children = (
+				416F753253F6BB18CE34385A /* App */,
+				0EAF388AD9E95F87EBE006E7 /* Models */,
+				22D7D504A7CD490C095B4BB7 /* Services */,
+				6C37A16A125DB2B509537F2A /* Theme */,
+				B09B9C9A3965ABEED1F1FCD2 /* ViewModels */,
+				67681A58A5F917E8196ED335 /* Views */,
+			);
+			path = PoopConnect;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		3AC07A0FAFCEB7B620C97AB8 /* PoopConnect */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 32AE3B28562BB5EF275C91EB /* Build configuration list for PBXNativeTarget "PoopConnect" */;
+			buildPhases = (
+				C82FAE96CC66843AFE1E204E /* Sources */,
+				1A8E3AF59CFE5E6D2C80512B /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = PoopConnect;
+			packageProductDependencies = (
+				30D8C95D29E01661E6C76942 /* FirebaseAuth */,
+				93931BAA238060502FF2FCDA /* FirebaseFirestore */,
+				857E0CEF1F2A1D0E46168AB8 /* FirebaseStorage */,
+			);
+			productName = PoopConnect;
+			productReference = D458D472EF12501744D7FD95 /* PoopConnect.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		7F7FBDD338C74161CAE7B2C6 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+				};
+			};
+			buildConfigurationList = 200C9B55521A20426B43901D /* Build configuration list for PBXProject "PoopConnect" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = C883B6A01294A6E24A1FB6F1;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				C11F7E2E947B15D2ED985918 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 5F2502DD340D9A7A3C51F383 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				3AC07A0FAFCEB7B620C97AB8 /* PoopConnect */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		C82FAE96CC66843AFE1E204E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				858655B2D1492403E4251127 /* ChatView.swift in Sources */,
+				74C62B99CE78167B500F3CBC /* ChatViewModel.swift in Sources */,
+				E0025156F287AFE9496020DA /* DrawingCanvasView.swift in Sources */,
+				4331193BEB82E4E17FAFAC9F /* FirebaseService.swift in Sources */,
+				9441CCBC10F1366867DDD923 /* HomeView.swift in Sources */,
+				F40A80A2F40724B3D947508B /* MatchmakingService.swift in Sources */,
+				0762244780A864E1188228A7 /* MatchmakingViewModel.swift in Sources */,
+				F7500F1C45D5106AC0568CE6 /* Message.swift in Sources */,
+				52BD2A27586A616B190A657F /* MessageBubble.swift in Sources */,
+				67A99FC4F4025140258F7B24 /* PoopConnectApp.swift in Sources */,
+				0EDF6FBA90EAAE71477CA11A /* Session.swift in Sources */,
+				990760D670A41ED3690BC017 /* Theme.swift in Sources */,
+				3E6A63B09ACE0CEE59D68ADC /* WaitingView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		43ED3FE15AAF8CF2B06AE085 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		832293B7079B4805955184AF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.poopconnect.app;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		C80220CA5147B92CEAADC267 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.poopconnect.app;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		D938DD788707434EB432A2B6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		200C9B55521A20426B43901D /* Build configuration list for PBXProject "PoopConnect" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D938DD788707434EB432A2B6 /* Debug */,
+				43ED3FE15AAF8CF2B06AE085 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		32AE3B28562BB5EF275C91EB /* Build configuration list for PBXNativeTarget "PoopConnect" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				832293B7079B4805955184AF /* Debug */,
+				C80220CA5147B92CEAADC267 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		C11F7E2E947B15D2ED985918 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/firebase/firebase-ios-sdk";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 10.29.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		30D8C95D29E01661E6C76942 /* FirebaseAuth */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = C11F7E2E947B15D2ED985918 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAuth;
+		};
+		857E0CEF1F2A1D0E46168AB8 /* FirebaseStorage */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = C11F7E2E947B15D2ED985918 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseStorage;
+		};
+		93931BAA238060502FF2FCDA /* FirebaseFirestore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = C11F7E2E947B15D2ED985918 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseFirestore;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 7F7FBDD338C74161CAE7B2C6 /* Project object */;
+}

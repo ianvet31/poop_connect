@@ -1,0 +1,29 @@
+name: PoopConnect
+options:
+  bundleIdPrefix: com.poopconnect
+  deploymentTarget:
+    iOS: "16.0"
+targets:
+  PoopConnect:
+    type: application
+    platform: iOS
+    sources:
+      - path: PoopConnect
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.poopconnect.app
+        SWIFT_VERSION: "5.0"
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        INFOPLIST_KEY_UIApplicationSceneManifest_Generation: YES
+    dependencies:
+      - package: Firebase
+        product: FirebaseAuth
+      - package: Firebase
+        product: FirebaseFirestore
+      - package: Firebase
+        product: FirebaseStorage
+packages:
+  Firebase:
+    url: https://github.com/firebase/firebase-ios-sdk
+    from: 10.29.0

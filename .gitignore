@@ -1,0 +1,10 @@
+.DS_Store
+xcuserdata/
+DerivedData/
+*.xcodeproj/xcuserdata/
+*.xcodeproj/project.xcworkspace/xcuserdata/
+build/
+.swiftpm/
+
+# Contains Firebase API keys - don't commit
+GoogleService-Info.plist
