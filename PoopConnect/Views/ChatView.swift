@@ -1,14 +1,14 @@
 import SwiftUI
 
-struct ChatView: View {
-    @StateObject private var viewModel: ChatViewModel
+struct ChatView<Model: ChatSessionModel>: View {
+    @StateObject private var viewModel: Model
     @State private var draftText = ""
     @State private var showDrawing = false
     @State private var showEndConfirm = false
     let onExit: () -> Void
 
-    init(session: Session, myUID: String, onExit: @escaping () -> Void) {
-        _viewModel = StateObject(wrappedValue: ChatViewModel(session: session, myUID: myUID))
+    init(viewModel: Model, onExit: @escaping () -> Void) {
+        _viewModel = StateObject(wrappedValue: viewModel)
         self.onExit = onExit
     }
 

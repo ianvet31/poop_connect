@@ -22,7 +22,12 @@ struct MessageBubble: View {
         case .text:
             Text(message.text ?? "")
         case .drawing:
-            if let urlString = message.imageURL, let url = URL(string: urlString) {
+            if let localImage = message.localImage {
+                Image(uiImage: localImage)
+                    .resizable()
+                    .scaledToFit()
+                    .frame(width: 160, height: 160)
+            } else if let urlString = message.imageURL, let url = URL(string: urlString) {
                 AsyncImage(url: url) { image in
                     image.resizable().scaledToFit()
                 } placeholder: {

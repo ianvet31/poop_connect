@@ -3,6 +3,7 @@ import SwiftUI
 struct HomeView: View {
     @StateObject private var matchmaking = MatchmakingViewModel()
     @State private var errorMessage: String?
+    @State private var showBotDemo = false
 
     var body: some View {
         NavigationStack {
@@ -14,6 +15,13 @@ struct HomeView: View {
                     Button("OK") { errorMessage = nil }
                 } message: {
                     Text(errorMessage ?? "")
+                }
+                .fullScreenCover(isPresented: $showBotDemo) {
+                    NavigationStack {
+                        ChatView(viewModel: DemoChatViewModel()) {
+                            showBotDemo = false
+                        }
+                    }
                 }
         }
     }
@@ -27,7 +35,7 @@ struct HomeView: View {
             WaitingView { matchmaking.cancel() }
         case .matched(let session):
             if let uid = FirebaseService.shared.currentUID {
-                ChatView(session: session, myUID: uid) {
+                ChatView(viewModel: ChatViewModel(session: session, myUID: uid)) {
                     matchmaking.returnToIdle()
                 }
             }
@@ -51,6 +59,8 @@ struct HomeView: View {
                 .padding(.horizontal, 40)
             Button("Sit Down") { matchmaking.startMatching() }
                 .buttonStyle(ToiletButtonStyle())
+            Button("🧪 Practice with a Bot") { showBotDemo = true }
+                .buttonStyle(ToiletButtonStyle(color: Theme.tile))
         }
         .frame(maxWidth: .infinity, maxHeight: .infinity)
         .background(Theme.background.ignoresSafeArea())

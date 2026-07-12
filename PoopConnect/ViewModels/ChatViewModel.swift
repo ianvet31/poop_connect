@@ -2,7 +2,7 @@ import FirebaseFirestore
 import UIKit
 
 @MainActor
-final class ChatViewModel: ObservableObject {
+final class ChatViewModel: ChatSessionModel {
     @Published var messages: [Message] = []
     @Published var sessionEnded = false
 
